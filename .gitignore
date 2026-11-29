@@ -1,0 +1,9 @@
+# Runtime binary assets are hosted as GitHub Release attachments, never committed to git.
+*.sf2
+*.sf3
+*.wav
+*.ogg
+*.mp3
+*.flac
+*.opus
+*.part
